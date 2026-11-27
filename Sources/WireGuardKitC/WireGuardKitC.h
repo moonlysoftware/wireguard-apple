@@ -3,6 +3,7 @@
 
 #include "key.h"
 #include "x25519.h"
+#include <sys/types.h> /* Moonly: newer SDKs no longer pull in u_int32_t and friends implicitly */
 
 /* From <sys/kern_control.h> */
 #define CTLIOCGINFO 0xc0644e03UL
